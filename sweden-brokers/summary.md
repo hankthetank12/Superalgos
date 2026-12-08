@@ -1,6 +1,6 @@
-# Sweden Retail Brokers – market share update, week ending 22 Nov 2026
+# Sweden Retail Brokers – market share update, week ending 29 Nov 2026
 
-Source: Walleye Data Science relay email of 30 Nov 2026 (Sweden Retail Brokers - 2026-11-30.xlsx); SensorTower app data through 25 Nov 2026, SimilarWeb web data through 24 Jul 2026.
+Source: Walleye Data Science relay email of 7 Dec 2026 (Sweden Retail Brokers - 2026-12-07.xlsx); SensorTower app data through 2 Dec 2026, SimilarWeb web data through 24 Jul 2026.
 
 Dashboard: https://claude.ai/code/artifact/5bb7e287-b511-4405-bef7-d01f13959629
 
@@ -9,39 +9,43 @@ Hub copy (SharePoint Dashboards folder): https://walleyetrading.sharepoint.com/s
 
 ## Headlines
 
-- DAU share, week ending 22 Nov 2026: Avanza 57.9% (+0.4 pp w/w, +2.6 pp y/y), Revolut 35.1% (−1.1 pp w/w, −3.8 pp y/y), Nordnet 5.7% (+0.5 pp w/w, +1.3 pp y/y), Trade Republic 0.91% (+0.06 pp w/w, −0.3 pp y/y), IBKR 0.25% (+0.07 pp w/w, +0.2 pp y/y), Robinhood 0.14% (+0.03 pp w/w, 0.00 pp y/y).
-- Download share, week ending 22 Nov 2026: Revolut 48.7% (−0.2 pp w/w, −16.9 pp y/y), Avanza 31.9% (−4.6 pp w/w, +6.6 pp y/y), Nordnet 16.4% (+4.7 pp w/w, +10.6 pp y/y), Montrose 1.7% (−0.4 pp w/w, −0.1 pp y/y), IBKR 0.90% (+0.4 pp w/w, +0.5 pp y/y), Robinhood 0.30% (+0.04 pp w/w, −0.5 pp y/y), Trade Republic 0.16% (+0.07 pp w/w, −0.1 pp y/y).
-- Biggest DAU-share movers on the week: Nordnet +0.5 pp, Revolut −1.1 pp. On the year: Avanza +2.6 pp, Revolut −3.8 pp.
-- Biggest download-share movers on the week: Nordnet +4.7 pp, Avanza −4.6 pp. On the year: Nordnet +10.6 pp, Revolut −16.9 pp.
-- Latest complete month (October 2026) DAU growth y/y: Avanza +2%, Revolut +3%, Nordnet −4%, Trade Republic −13% (14 of 31 days), IBKR −10% (30 of 31 days), Robinhood −6% (29 of 31 days). Downloads y/y: Revolut −13%, Avanza −8%, Nordnet −49%, Montrose +8%, IBKR −75% (30 of 31 days), Robinhood −81% (29 of 31 days), Trade Republic −59% (14 of 31 days).
+- DAU share, week ending 29 Nov 2026: Avanza 57.9% (+0.2 pp w/w, +1.6 pp y/y), Revolut 35.4% (+1.0 pp w/w, −2.5 pp y/y), Nordnet 5.4% (−1.1 pp w/w, +0.8 pp y/y), Trade Republic 0.89% (−0.03 pp w/w, −0.1 pp y/y), IBKR 0.21% (−0.04 pp w/w, +0.1 pp y/y), Robinhood 0.13% (−0.01 pp w/w, −0.01 pp y/y).
+- Download share, week ending 29 Nov 2026: Revolut 51.6% (+2.7 pp w/w, −10.7 pp y/y), Avanza 40.1% (+8.3 pp w/w, +11.5 pp y/y), Nordnet 5.5% (−10.7 pp w/w, −0.4 pp y/y), Montrose 1.6% (−0.09 pp w/w, −0.2 pp y/y), IBKR 0.83% (−0.06 pp w/w, +0.5 pp y/y), Robinhood 0.32% (+0.02 pp w/w, −0.4 pp y/y), Trade Republic 0.04% (−0.1 pp w/w, −0.2 pp y/y).
+- Biggest DAU-share movers on the week: Revolut +1.0 pp, Nordnet −1.1 pp. On the year: Avanza +1.6 pp, Revolut −2.5 pp.
+- Biggest download-share movers on the week: Avanza +8.3 pp, Nordnet −10.7 pp. On the year: Avanza +11.5 pp, Revolut −10.7 pp.
+- Latest complete month (November 2026) DAU growth y/y: Avanza +9%, Revolut −1%, Nordnet +29%, Trade Republic −4% (13 of 30 days), IBKR +80% (29 of 30 days), Robinhood −7% (29 of 30 days). Downloads y/y: Revolut −11%, Avanza +36%, Nordnet +72%, Montrose −21%, IBKR +23% (29 of 30 days), Robinhood −58% (29 of 30 days), Trade Republic −51% (13 of 30 days).
 - Web (desktop uniques, week ending 19 Jul 2026, three sites only): Avanza 80.4% (+1.9 pp y/y), Nordnet 18.1% (−2.4 pp y/y), Montrose 1.5% (+0.5 pp y/y). Mobile web: Avanza 77.4% (+2.2 pp y/y), Nordnet 21.6% (−2.9 pp y/y), Montrose 1.1% (+0.7 pp y/y).
 
-## Share of daily active users – week ending 22 Nov 2026
+## Share of daily active users – week ending 29 Nov 2026
 
 | Broker | Share | vs prior week | vs year ago | Avg per day | y/y growth |
 |---|---:|---:|---:|---:|---:|
-| Avanza | 57.9% | +0.4 pp | +2.6 pp | 303,659 | +10% |
-| Revolut | 35.1% | −1.1 pp | −3.8 pp | 183,999 | −5% |
-| Nordnet | 5.7% | +0.5 pp | +1.3 pp | 30,086 | +34% |
-| Trade Republic* | 0.91% | +0.06 pp | −0.3 pp | 4,775 | −19% |
-| IBKR | 0.25% | +0.07 pp | +0.2 pp | 1,319 | +289% |
-| Robinhood | 0.14% | +0.03 pp | 0.00 pp | 746 | +1% |
+| Avanza | 57.9% | +0.2 pp | +1.6 pp | 311,026 | +2% |
+| Revolut | 35.4% | +1.0 pp | −2.5 pp | 189,996 | −7% |
+| Nordnet | 5.4% | −1.1 pp | +0.8 pp | 29,166 | +17% |
+| Trade Republic* | 0.89% | −0.03 pp | −0.1 pp | 4,776 | −13% |
+| IBKR | 0.21% | −0.04 pp | +0.1 pp | 1,124 | +221% |
+| Robinhood* | 0.13% | −0.01 pp | −0.01 pp | 709 | −8% |
 
-* Trade Republic: averaged over the 5 of 7 days with data. The relay email averages reported days too, so its y/y matches.
+* Trade Republic: averaged over the 2 of 7 days with data. The relay email averages reported days too, so its y/y matches.
 
-## Share of app downloads – week ending 22 Nov 2026
+* Robinhood: averaged over the 6 of 7 days with data. The relay email averages reported days too, so its y/y matches.
+
+## Share of app downloads – week ending 29 Nov 2026
 
 | Broker | Share | vs prior week | vs year ago | Avg per day | y/y growth |
 |---|---:|---:|---:|---:|---:|
-| Revolut | 48.7% | −0.2 pp | −16.9 pp | 1,323 | −10% |
-| Avanza | 31.9% | −4.6 pp | +6.6 pp | 868 | +52% |
-| Nordnet | 16.4% | +4.7 pp | +10.6 pp | 445 | +242% |
-| Montrose | 1.7% | −0.4 pp | −0.1 pp | 46 | +11% |
-| IBKR | 0.90% | +0.4 pp | +0.5 pp | 24 | +159% |
-| Robinhood | 0.30% | +0.04 pp | −0.5 pp | 8 | −53% |
-| Trade Republic* | 0.16% | +0.07 pp | −0.1 pp | 4 | −33% |
+| Revolut | 51.6% | +2.7 pp | −10.7 pp | 1,201 | −18% |
+| Avanza | 40.1% | +8.3 pp | +11.5 pp | 933 | +39% |
+| Nordnet | 5.5% | −10.7 pp | −0.4 pp | 129 | −8% |
+| Montrose | 1.6% | −0.09 pp | −0.2 pp | 37 | −13% |
+| IBKR | 0.83% | −0.06 pp | +0.5 pp | 19 | +165% |
+| Robinhood* | 0.32% | +0.02 pp | −0.4 pp | 8 | −56% |
+| Trade Republic* | 0.04% | −0.1 pp | −0.2 pp | 1 | −85% |
 
-* Trade Republic: averaged over the 5 of 7 days with data. The relay email sums downloads over the period, so unreported days count as zero there and its y/y is lower.
+* Robinhood: averaged over the 6 of 7 days with data. The relay email sums downloads over the period, so unreported days count as zero there and its y/y is lower.
+
+* Trade Republic: averaged over the 2 of 7 days with data. The relay email sums downloads over the period, so unreported days count as zero there and its y/y is lower.
 
 ## Caveats
 
